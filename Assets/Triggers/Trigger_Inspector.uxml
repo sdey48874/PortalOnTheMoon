@@ -1,0 +1,8 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" editor-extension-mode="True">
+    <ui:Label text="Triggers" style="-unity-font-definition: url(&quot;project://database/Assets/Fonts/UBUNTU-B.TTF?fileID=12800000&amp;guid=b405a06da48bb57439a479716515ec87&amp;type=3#UBUNTU-B&quot;);" />
+    <ui:EnumField label="Types:" value="Center" type="UnityEngine.TextAlignment, UnityEngine.TextRenderingModule" style="-unity-font-definition: url(&quot;project://database/Assets/Fonts/UBUNTU-B.TTF?fileID=12800000&amp;guid=b405a06da48bb57439a479716515ec87&amp;type=3#UBUNTU-B&quot;); -unity-text-align: upper-left; border-top-left-radius: 0; border-top-right-radius: 0; border-bottom-right-radius: 0; border-bottom-left-radius: 0;">
+        <Bindings>
+            <ui:DataBinding property="value" data-source-path="types" binding-mode="ToTarget" />
+        </Bindings>
+    </ui:EnumField>
+</ui:UXML>
